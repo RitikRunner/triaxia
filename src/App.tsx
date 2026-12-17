@@ -77,7 +77,7 @@ export function App() {
   const loadBundledSamples = useCallback(
     async (announce = false) => {
       try {
-        const res = await fetch('/user_templates.json');
+        const res = await fetch(`${import.meta.env.BASE_URL}user_templates.json`);
         if (!res.ok) {
           throw new Error(`HTTP ${res.status} while loading user_templates.json`);
         }
